@@ -1,0 +1,779 @@
+[
+  {
+    "lot": "lo1",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "batch_rule_z": {
+        "car_n": 136,
+        "car_base_minus_ground": 0.072,
+        "car_peer_base_minus_ground": 0.079,
+        "car_base_minus_lowest_point": -0.137,
+        "car_peer_base_minus_lowest_point": -0.015,
+        "median_base_car": -1.638,
+        "ref_base_car": -1.74,
+        "cyclist_n": 69,
+        "cyclist_base_minus_ground": 0.314,
+        "cyclist_peer_base_minus_ground": 0.105,
+        "cyclist_base_minus_lowest_point": -0.077,
+        "cyclist_peer_base_minus_lowest_point": -0.091,
+        "median_base_cyclist": -1.183,
+        "ref_base_cyclist": -1.56,
+        "off_ground_but_bottom_on_object": [
+          "Cyclist"
+        ],
+        "pedestrian_n": 9,
+        "pedestrian_base_minus_ground": 0.135,
+        "pedestrian_peer_base_minus_ground": 0.169,
+        "pedestrian_base_minus_lowest_point": -0.363,
+        "pedestrian_peer_base_minus_lowest_point": -0.245,
+        "median_base_pedestrian": -1.14,
+        "ref_base_pedestrian": -1.46
+      },
+      "batch_rule_size": {
+        "car_median_lwh": [
+          4.071,
+          1.735,
+          1.489
+        ],
+        "car_peer_median_lwh": [
+          4.081,
+          1.738,
+          1.498
+        ],
+        "car_inside_4_3": 0.603,
+        "car_peer_inside_4_3": 0.545,
+        "car_extent_over_box": [
+          1.0,
+          1.117,
+          1.117
+        ],
+        "car_extent_vs_peers": {
+          "l": 1.027,
+          "w": 1.014,
+          "h": 1.035
+        },
+        "cyclist_median_lwh": [
+          1.89,
+          0.695,
+          1.753
+        ],
+        "cyclist_peer_median_lwh": [
+          1.888,
+          0.698,
+          1.749
+        ],
+        "cyclist_inside_4_3": 0.928,
+        "cyclist_peer_inside_4_3": 0.966,
+        "cyclist_extent_over_box": [
+          1.46,
+          1.459,
+          1.486
+        ],
+        "cyclist_extent_vs_peers": {
+          "l": 1.067,
+          "w": 1.022,
+          "h": 1.133
+        }
+      },
+      "batch_rule_xy": {
+        "car_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        },
+        "cyclist_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        }
+      },
+      "batch_rule_yaw": {
+        "car_against_traffic": {
+          "n": 84,
+          "wrong": 30,
+          "share": 0.357
+        },
+        "cyclist_against_traffic": {
+          "n": 16,
+          "wrong": 6,
+          "share": 0.375
+        },
+        "cyclist_peer_against_traffic_share": 0.333,
+        "cyclist_reversed_vs_car": {
+          "n": 34,
+          "share": 0.265
+        },
+        "cyclist_peer_reversed_vs_car": 0.176,
+        "pedestrian_against_traffic": {
+          "n": 2,
+          "wrong": 2,
+          "share": 1.0
+        },
+        "pedestrian_peer_against_traffic_share": 0.25
+      },
+      "batch_rule_ecodes": {
+        "n_boxes": 214,
+        "rate_E2": 0.411,
+        "rate_E3": 0.009,
+        "rate_E6": 0.023
+      }
+    }
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "batch_rule_z": {
+        "car_n": 61,
+        "car_base_minus_ground": 0.079,
+        "car_peer_base_minus_ground": 0.072,
+        "car_base_minus_lowest_point": 0.015,
+        "car_peer_base_minus_lowest_point": -0.016,
+        "median_base_car": -1.753,
+        "ref_base_car": -1.74,
+        "truck_n": 7,
+        "truck_base_minus_ground": -0.278,
+        "truck_peer_base_minus_ground": null,
+        "truck_base_minus_lowest_point": -0.144,
+        "truck_peer_base_minus_lowest_point": null,
+        "median_base_truck": -1.72,
+        "ref_base_truck": -1.65,
+        "bus_n": 2,
+        "bus_base_minus_ground": 0.133,
+        "bus_peer_base_minus_ground": null,
+        "bus_base_minus_lowest_point": 0.035,
+        "bus_peer_base_minus_lowest_point": null,
+        "median_base_bus": -1.399,
+        "ref_base_bus": -1.73,
+        "cyclist_n": 30,
+        "cyclist_base_minus_ground": 0.116,
+        "cyclist_peer_base_minus_ground": 0.105,
+        "cyclist_base_minus_lowest_point": -0.026,
+        "cyclist_peer_base_minus_lowest_point": -0.091,
+        "median_base_cyclist": -1.442,
+        "ref_base_cyclist": -1.56,
+        "pedestrian_n": 13,
+        "pedestrian_base_minus_ground": 0.169,
+        "pedestrian_peer_base_minus_ground": 0.135,
+        "pedestrian_base_minus_lowest_point": -0.097,
+        "pedestrian_peer_base_minus_lowest_point": -0.363,
+        "median_base_pedestrian": -1.407,
+        "ref_base_pedestrian": -1.46
+      },
+      "batch_rule_size": {
+        "car_median_lwh": [
+          4.386,
+          1.827,
+          1.559
+        ],
+        "car_peer_median_lwh": [
+          4.071,
+          1.735,
+          1.495
+        ],
+        "car_inside_4_3": 0.508,
+        "car_peer_inside_4_3": 0.603,
+        "car_extent_over_box": [
+          0.977,
+          0.991,
+          1.048
+        ],
+        "car_extent_vs_peers": {
+          "l": 1.003,
+          "w": 0.887,
+          "h": 0.946
+        },
+        "cyclist_median_lwh": [
+          1.947,
+          0.783,
+          1.476
+        ],
+        "cyclist_peer_median_lwh": [
+          1.888,
+          0.695,
+          1.753
+        ],
+        "cyclist_inside_4_3": 0.533,
+        "cyclist_peer_inside_4_3": 0.966,
+        "cyclist_extent_over_box": [
+          0.909,
+          0.813,
+          1.058
+        ],
+        "cyclist_extent_vs_peers": {
+          "l": 0.656,
+          "w": 0.569,
+          "h": 0.743
+        },
+        "pedestrian_median_lwh": [
+          0.72,
+          0.703,
+          1.665
+        ],
+        "pedestrian_peer_median_lwh": [
+          0.879,
+          0.772,
+          1.743
+        ],
+        "pedestrian_inside_4_3": 1.0,
+        "pedestrian_peer_inside_4_3": 0.6,
+        "pedestrian_extent_over_box": [
+          0.872,
+          1.01,
+          1.025
+        ],
+        "pedestrian_extent_vs_peers": {}
+      },
+      "batch_rule_xy": {
+        "car_best_shift": {
+          "dx": -0.0,
+          "dy": -0.1,
+          "shift_m": 0.1,
+          "gain": 0.004
+        },
+        "cyclist_best_shift": {
+          "dx": -0.1,
+          "dy": 0.2,
+          "shift_m": 0.22,
+          "gain": 0.076
+        },
+        "pedestrian_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        }
+      },
+      "batch_rule_yaw": {
+        "car_against_traffic": {
+          "n": 54,
+          "wrong": 11,
+          "share": 0.204
+        },
+        "truck_against_traffic": {
+          "n": 4,
+          "wrong": 2,
+          "share": 0.5
+        },
+        "truck_peer_against_traffic_share": null,
+        "bus_against_traffic": {
+          "n": 0,
+          "wrong": 0,
+          "share": null
+        },
+        "bus_peer_against_traffic_share": null,
+        "cyclist_against_traffic": {
+          "n": 20,
+          "wrong": 2,
+          "share": 0.1
+        },
+        "cyclist_peer_against_traffic_share": 0.353,
+        "cyclist_reversed_vs_car": {
+          "n": 3,
+          "share": 0.0
+        },
+        "cyclist_peer_reversed_vs_car": 0.2,
+        "pedestrian_against_traffic": {
+          "n": 8,
+          "wrong": 5,
+          "share": 0.625
+        },
+        "pedestrian_peer_against_traffic_share": 0.25,
+        "pedestrian_reversed_vs_car": {
+          "n": 4,
+          "share": 0.5
+        },
+        "pedestrian_peer_reversed_vs_car": null
+      },
+      "batch_rule_ecodes": {
+        "n_boxes": 113,
+        "rate_E2": 0.133,
+        "rate_E3": 0.088,
+        "rate_E6": 0.009
+      }
+    }
+  },
+  {
+    "lot": "lo3",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "batch_rule_z": {
+        "car_n": 131,
+        "car_base_minus_ground": 0.057,
+        "car_peer_base_minus_ground": 0.079,
+        "car_base_minus_lowest_point": -0.015,
+        "car_peer_base_minus_lowest_point": -0.016,
+        "median_base_car": -1.715,
+        "ref_base_car": -1.74,
+        "cyclist_n": 38,
+        "cyclist_base_minus_ground": 0.065,
+        "cyclist_peer_base_minus_ground": 0.116,
+        "cyclist_base_minus_lowest_point": -0.105,
+        "cyclist_peer_base_minus_lowest_point": -0.077,
+        "median_base_cyclist": -1.546,
+        "ref_base_cyclist": -1.56,
+        "pedestrian_n": 7,
+        "pedestrian_base_minus_ground": 0.005,
+        "pedestrian_peer_base_minus_ground": 0.169,
+        "pedestrian_base_minus_lowest_point": -0.189,
+        "pedestrian_peer_base_minus_lowest_point": -0.363,
+        "median_base_pedestrian": -1.73,
+        "ref_base_pedestrian": -1.46
+      },
+      "batch_rule_size": {
+        "car_median_lwh": [
+          4.034,
+          1.738,
+          1.498
+        ],
+        "car_peer_median_lwh": [
+          4.081,
+          1.735,
+          1.495
+        ],
+        "car_inside_4_3": 0.634,
+        "car_peer_inside_4_3": 0.545,
+        "car_extent_over_box": [
+          0.974,
+          1.102,
+          1.079
+        ],
+        "car_extent_vs_peers": {
+          "l": 0.997,
+          "w": 0.987,
+          "h": 0.974
+        },
+        "cyclist_median_lwh": [
+          1.888,
+          0.71,
+          1.741
+        ],
+        "cyclist_peer_median_lwh": [
+          1.89,
+          0.695,
+          1.753
+        ],
+        "cyclist_inside_4_3": 0.974,
+        "cyclist_peer_inside_4_3": 0.939,
+        "cyclist_extent_over_box": [
+          1.386,
+          1.401,
+          1.312
+        ],
+        "cyclist_extent_vs_peers": {
+          "l": 1.013,
+          "w": 0.98,
+          "h": 0.922
+        }
+      },
+      "batch_rule_xy": {
+        "car_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        },
+        "cyclist_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        }
+      },
+      "batch_rule_yaw": {
+        "car_against_traffic": {
+          "n": 76,
+          "wrong": 21,
+          "share": 0.276
+        },
+        "cyclist_against_traffic": {
+          "n": 12,
+          "wrong": 2,
+          "share": 0.167
+        },
+        "cyclist_peer_against_traffic_share": 0.353,
+        "cyclist_reversed_vs_car": {
+          "n": 17,
+          "share": 0.176
+        },
+        "cyclist_peer_reversed_vs_car": 0.2,
+        "pedestrian_against_traffic": {
+          "n": 0,
+          "wrong": 0,
+          "share": null
+        },
+        "pedestrian_peer_against_traffic_share": 0.438
+      },
+      "batch_rule_ecodes": {
+        "n_boxes": 176,
+        "rate_E2": 0.267,
+        "rate_E3": 0.011,
+        "rate_E6": 0.023
+      }
+    }
+  },
+  {
+    "lot": "lo4",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "batch_rule_z": {
+        "car_n": 130,
+        "car_base_minus_ground": 0.089,
+        "car_peer_base_minus_ground": 0.072,
+        "car_base_minus_lowest_point": -0.016,
+        "car_peer_base_minus_lowest_point": -0.015,
+        "median_base_car": -1.703,
+        "ref_base_car": -1.74,
+        "cyclist_n": 30,
+        "cyclist_base_minus_ground": 0.213,
+        "cyclist_peer_base_minus_ground": 0.105,
+        "cyclist_base_minus_lowest_point": -0.091,
+        "cyclist_peer_base_minus_lowest_point": -0.077,
+        "median_base_cyclist": -1.139,
+        "ref_base_cyclist": -1.56,
+        "pedestrian_n": 5,
+        "pedestrian_base_minus_ground": 0.019,
+        "pedestrian_peer_base_minus_ground": 0.169,
+        "pedestrian_base_minus_lowest_point": -0.369,
+        "pedestrian_peer_base_minus_lowest_point": -0.245,
+        "median_base_pedestrian": -1.567,
+        "ref_base_pedestrian": -1.46
+      },
+      "batch_rule_size": {
+        "car_median_lwh": [
+          4.081,
+          1.713,
+          1.466
+        ],
+        "car_peer_median_lwh": [
+          4.071,
+          1.738,
+          1.498
+        ],
+        "car_inside_4_3": 0.469,
+        "car_peer_inside_4_3": 0.603,
+        "car_extent_over_box": [
+          0.973,
+          1.077,
+          1.066
+        ],
+        "car_extent_vs_peers": {
+          "l": 0.996,
+          "w": 0.964,
+          "h": 0.962
+        },
+        "cyclist_median_lwh": [
+          1.901,
+          0.684,
+          1.769
+        ],
+        "cyclist_peer_median_lwh": [
+          1.888,
+          0.698,
+          1.749
+        ],
+        "cyclist_inside_4_3": 0.967,
+        "cyclist_peer_inside_4_3": 0.939,
+        "cyclist_extent_over_box": [
+          1.368,
+          1.427,
+          1.118
+        ],
+        "cyclist_extent_vs_peers": {
+          "l": 0.987,
+          "w": 0.999,
+          "h": 0.786
+        }
+      },
+      "batch_rule_xy": {
+        "car_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        },
+        "cyclist_best_shift": {
+          "dx": 0.1,
+          "dy": -0.0,
+          "shift_m": 0.1,
+          "gain": 0.005
+        }
+      },
+      "batch_rule_yaw": {
+        "car_against_traffic": {
+          "n": 78,
+          "wrong": 15,
+          "share": 0.192
+        },
+        "cyclist_against_traffic": {
+          "n": 9,
+          "wrong": 3,
+          "share": 0.333
+        },
+        "cyclist_peer_against_traffic_share": 0.353,
+        "cyclist_reversed_vs_car": {
+          "n": 15,
+          "share": 0.2
+        },
+        "cyclist_peer_reversed_vs_car": 0.176,
+        "pedestrian_against_traffic": {
+          "n": 0,
+          "wrong": 0,
+          "share": null
+        },
+        "pedestrian_peer_against_traffic_share": 0.438
+      },
+      "batch_rule_ecodes": {
+        "n_boxes": 165,
+        "rate_E2": 0.315,
+        "rate_E3": 0.012,
+        "rate_E6": 0.018
+      }
+    }
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "batch_rule_z": {
+        "car_n": 118,
+        "car_base_minus_ground": 0.142,
+        "car_peer_base_minus_ground": 0.072,
+        "car_base_minus_lowest_point": -0.0,
+        "car_peer_base_minus_lowest_point": -0.016,
+        "median_base_car": -1.615,
+        "ref_base_car": -1.74,
+        "cyclist_n": 49,
+        "cyclist_base_minus_ground": 0.026,
+        "cyclist_peer_base_minus_ground": 0.116,
+        "cyclist_base_minus_lowest_point": -0.062,
+        "cyclist_peer_base_minus_lowest_point": -0.091,
+        "median_base_cyclist": -1.583,
+        "ref_base_cyclist": -1.56,
+        "pedestrian_n": 10,
+        "pedestrian_base_minus_ground": 0.494,
+        "pedestrian_peer_base_minus_ground": 0.135,
+        "pedestrian_base_minus_lowest_point": -0.245,
+        "pedestrian_peer_base_minus_lowest_point": -0.363,
+        "median_base_pedestrian": -1.333,
+        "ref_base_pedestrian": -1.46
+      },
+      "batch_rule_size": {
+        "car_median_lwh": [
+          4.117,
+          1.744,
+          1.511
+        ],
+        "car_peer_median_lwh": [
+          4.071,
+          1.735,
+          1.495
+        ],
+        "car_inside_4_3": 0.712,
+        "car_peer_inside_4_3": 0.545,
+        "car_extent_over_box": [
+          0.972,
+          1.14,
+          1.138
+        ],
+        "car_extent_vs_peers": {
+          "l": 0.995,
+          "w": 1.034,
+          "h": 1.055
+        },
+        "cyclist_median_lwh": [
+          1.886,
+          0.698,
+          1.761
+        ],
+        "cyclist_peer_median_lwh": [
+          1.89,
+          0.695,
+          1.749
+        ],
+        "cyclist_inside_4_3": 0.939,
+        "cyclist_peer_inside_4_3": 0.966,
+        "cyclist_extent_over_box": [
+          1.431,
+          1.472,
+          1.434
+        ],
+        "cyclist_extent_vs_peers": {
+          "l": 1.046,
+          "w": 1.032,
+          "h": 1.093
+        }
+      },
+      "batch_rule_xy": {
+        "car_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        },
+        "cyclist_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        }
+      },
+      "batch_rule_yaw": {
+        "car_against_traffic": {
+          "n": 72,
+          "wrong": 20,
+          "share": 0.278
+        },
+        "cyclist_against_traffic": {
+          "n": 17,
+          "wrong": 6,
+          "share": 0.353
+        },
+        "cyclist_peer_against_traffic_share": 0.333,
+        "cyclist_reversed_vs_car": {
+          "n": 23,
+          "share": 0.13
+        },
+        "cyclist_peer_reversed_vs_car": 0.2,
+        "pedestrian_against_traffic": {
+          "n": 4,
+          "wrong": 1,
+          "share": 0.25
+        },
+        "pedestrian_peer_against_traffic_share": 0.625
+      },
+      "batch_rule_ecodes": {
+        "n_boxes": 177,
+        "rate_E2": 0.333,
+        "rate_E3": 0.017,
+        "rate_E6": 0.056
+      }
+    }
+  },
+  {
+    "lot": "lo6",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "batch_rule_z": {
+        "car_n": 121,
+        "car_base_minus_ground": 0.063,
+        "car_peer_base_minus_ground": 0.079,
+        "car_base_minus_lowest_point": -0.081,
+        "car_peer_base_minus_lowest_point": -0.015,
+        "median_base_car": -1.686,
+        "ref_base_car": -1.74,
+        "cyclist_n": 59,
+        "cyclist_base_minus_ground": 0.105,
+        "cyclist_peer_base_minus_ground": 0.116,
+        "cyclist_base_minus_lowest_point": -0.193,
+        "cyclist_peer_base_minus_lowest_point": -0.077,
+        "median_base_cyclist": -1.34,
+        "ref_base_cyclist": -1.56,
+        "pedestrian_n": 5,
+        "pedestrian_base_minus_ground": 0.423,
+        "pedestrian_peer_base_minus_ground": 0.135,
+        "pedestrian_base_minus_lowest_point": -0.401,
+        "pedestrian_peer_base_minus_lowest_point": -0.245,
+        "median_base_pedestrian": -1.302,
+        "ref_base_pedestrian": -1.46
+      },
+      "batch_rule_size": {
+        "car_median_lwh": [
+          3.981,
+          1.722,
+          1.495
+        ],
+        "car_peer_median_lwh": [
+          4.081,
+          1.738,
+          1.498
+        ],
+        "car_inside_4_3": 0.545,
+        "car_peer_inside_4_3": 0.603,
+        "car_extent_over_box": [
+          0.988,
+          1.124,
+          1.108
+        ],
+        "car_extent_vs_peers": {
+          "l": 1.014,
+          "w": 1.02,
+          "h": 1.027
+        },
+        "cyclist_median_lwh": [
+          1.865,
+          0.665,
+          1.749
+        ],
+        "cyclist_peer_median_lwh": [
+          1.89,
+          0.698,
+          1.753
+        ],
+        "cyclist_inside_4_3": 0.966,
+        "cyclist_peer_inside_4_3": 0.939,
+        "cyclist_extent_over_box": [
+          1.309,
+          1.429,
+          1.423
+        ],
+        "cyclist_extent_vs_peers": {
+          "l": 0.944,
+          "w": 1.001,
+          "h": 1.085
+        }
+      },
+      "batch_rule_xy": {
+        "car_best_shift": {
+          "dx": -0.1,
+          "dy": -0.0,
+          "shift_m": 0.1,
+          "gain": 0.002
+        },
+        "cyclist_best_shift": {
+          "dx": -0.0,
+          "dy": -0.0,
+          "shift_m": 0.0,
+          "gain": 0.0
+        }
+      },
+      "batch_rule_yaw": {
+        "car_against_traffic": {
+          "n": 81,
+          "wrong": 27,
+          "share": 0.333
+        },
+        "cyclist_against_traffic": {
+          "n": 21,
+          "wrong": 11,
+          "share": 0.524
+        },
+        "cyclist_peer_against_traffic_share": 0.333,
+        "cyclist_reversed_vs_car": {
+          "n": 27,
+          "share": 0.37
+        },
+        "cyclist_peer_reversed_vs_car": 0.176,
+        "pedestrian_against_traffic": {
+          "n": 4,
+          "wrong": 0,
+          "share": 0.0
+        },
+        "pedestrian_peer_against_traffic_share": 0.625
+      },
+      "batch_rule_ecodes": {
+        "n_boxes": 185,
+        "rate_E2": 0.389,
+        "rate_E6": 0.038
+      }
+    }
+  }
+]

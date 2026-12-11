@@ -1,0 +1,68 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f59,p30,Car,2,P2,Y,E7,chinh,lot,Y,"cam01: box gốc lệch khỏi xe trắng ~0,5 m; best_shift Car (-0,4;+0,3)"
+lo1,s03f49,p44,Car,2,P2,Y,E7,chinh,lot,Y,"cam01: box gốc lệch sang phải xe trắng; sau dx-0,35 dy+0,35 trùm đúng xe"
+lo1,s04f15,p3,Cyclist,2,P2,Y,E7,chinh,lot,Y,"cam09: xe máy nằm lệch mép box gốc; Cyclist best_shift (-0,4;+0,4)"
+lo1,s05f39,p32,Car,2,P2,Y,E4,nang,box,N,"cam01: box Car 4,90x1,87x1,87 trên xe buýt; sai class + kích thước (TK-4)"
+lo1,s05f39,p24,Cyclist,2,P2,Y,E6,chinh,box,N,"cam08: chỉ có bụi cây, nghi box ma"
+lo1,s01f59,p8,Car,3,P3,Y,OK,,lot,Y,xác minh sau sửa: box xanh trùm đúng xe tối màu giữa hai xe trắng
+lo1,s05f39,p13,Cyclist,3,P3,Y,E6,chinh,box,N,xác minh vị trí sau sửa ổn nhưng camera chỉ thấy rặng cây: box ma
+lo2,s04f12,p20,Car,2,P2,Y,OK,,box,N,lô không có cờ; mở ngẫu nhiên: khớp xe phía trước
+lo2,s05f28,p15,Truck,2,P2,Y,E4,chinh,box,N,ô tô con sau bụi cây gán Truck
+lo2,s01f44,p30,Car,2,P2,Y,OK,,box,N,khớp
+lo2,s01f05,p23,Car,3,P3,Y,OK,,box,N,khớp xe đối diện
+lo2,s01f44,p28,Pedestrian,3,P3,Y,OK,,box,N,"người dắt xe đạp, box đúng"
+lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lot,Y,cam08: người lái nhìn sang trái ảnh = +x (cùng chiều xe ego) nhưng yaw 174° (-x)
+lo3,s05f24,p9,Cyclist,2,P3,Y,E1,nang,lot,Y,"cam08: đầu xe máy quay sang trái ảnh (+x), yaw gốc 184°"
+lo3,s03f45,p5,Cyclist,2,P3,Y,E1,nang,lot,Y,"cam08: người lái quay mặt về camera, yaw gốc 270° (đi xa camera)"
+lo3,s05f24,p30,Cyclist,2,P3,Y,OK,,box,Y,"hướng gốc 296° có vẻ đúng (đi ngang); sau khi lật cả class box này thành sai, ghi TK-2"
+lo3,s03f45,p10,Cyclist,3,P4,Y,OK,,lot,Y,"xác minh sau lật: xe máy đi cùng chiều, mũi tên mới đúng hướng"
+lo3,s03f45,p34,Cyclist,3,P4,Y,OK,,lot,Y,"xác minh sau lật: xe đạp đi sang trái ảnh cam08 = +x, đúng"
+lo3,s04f59,p14,Cyclist,3,P4,Y,OK,,lot,Y,xác minh sau lật: bên trái đường (y>0) đi -x đúng luật đi bên phải
+lo4,s02f27,p17,Car,2,P4,Y,E3,chinh,lot,Y,"cam09: box gốc nhỏ hơn xe Audi rõ rệt; Car trung vị 3,54x1,49x1,27"
+lo4,s05f09,p6,Car,2,P4,Y,E3,chinh,lot,Y,cam01: box gốc hụt cả dài và cao so với xe
+lo4,s05f09,p5,Car,2,P4,Y,E3,chinh,lot,Y,"cam08: xe MPV vượt box gốc; sau x1,15 trùm đủ"
+lo4,s02f06,p33,Car,2,P4,Y,E6,chinh,box,N,"cam09: bụi cây, không có xe; kích thước gốc 2,88x1,42x1,20"
+lo4,s04f07,p2,Car,3,P5,Y,OK,,lot,Y,xác minh sau co giãn: box trùm đủ xe
+lo4,s04f27,p6,Car,3,P5,Y,OK,,lot,Y,xác minh sau co giãn: khớp xe đen
+lo5,s04f58,p22,Car,2,P5,Y,OK,,box,N,lô không có cờ; mở ngẫu nhiên: khớp
+lo5,s02f33,p10,Car,2,P5,Y,E6,chinh,box,N,"dải phân cách, không có xe"
+lo5,s05f19,p27,Cyclist,2,P5,Y,E6,chinh,box,N,bụi cây
+lo5,s04f58,p7,Cyclist,2,P5,Y,E4,chinh,box,N,hai người đi bộ sau hàng rào gán Cyclist
+lo5,s04f13,p17,Car,3,P1,Y,OK,,box,N,"van trắng, khớp"
+lo5,s01f40,p38,Cyclist,3,P1,Y,E6,chinh,box,N,box Cyclist đè lên nắp capo ô tô
+lo6,s01f43,p30,Car,2,P1,Y,E2,chinh,lot,Y,"cam05: đáy box gốc cao hơn bánh xe ~0,45 m"
+lo6,s01f56,p11,Car,2,P1,Y,E2,chinh,lot,Y,cam01: box gốc lơ lửng trên xe trắng
+lo6,s01f43,p6,Car,2,P1,Y,E2,chinh,lot,Y,"cam01: box gốc lơ lửng; base−ground cả lô 0,518 (lô khác 0,079)"
+lo6,s03f57,p9,Car,3,P2,Y,OK,,lot,Y,"xác minh sau dz -0,45: đáy box chạm mặt đường"
+lo6,s01f56,p8,Cyclist,3,P2,Y,OK,,lot,Y,"xác minh sau dz -0,45: đáy box chạm đất"
+lo1,s01f29,p18,Car,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo1,s01f59,p40,Car,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo1,s03f21,p1,Car,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo1,s03f49,p19,Car,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo1,s04f15,p17,Car,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo1,s05f39,p18,Car,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo2,s05f28,p26,Truck,1,P1,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s01f33,p8,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s01f33,p14,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s03f14,p12,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s03f45,p28,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s04f59,p2,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s04f59,p13,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo3,s05f24,p14,Car,1,P2,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo4,s02f06,p27,Car,1,P3,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo4,s02f27,p12,Car,1,P3,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo4,s03f52,p19,Car,1,P3,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo4,s04f27,p9,Car,1,P3,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo4,s05f09,p8,Car,1,P3,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo5,s01f18,p16,Car,1,P4,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo5,s01f40,p18,Car,1,P4,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo5,s02f33,p17,Car,1,P4,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo5,s04f13,p13,Car,1,P4,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo5,s04f58,p11,Car,1,P4,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s01f43,p25,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s01f56,p28,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s02f34,p18,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s03f57,p30,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s04f47,p11,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s04f47,p15,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
+lo6,s05f41,p23,Car,1,P5,N,E6,chinh,box,Y,"script: tâm box cách LiDAR <2,5 m (box trên chính xe thu dữ liệu), không mở; đã xóa"
